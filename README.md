@@ -13,7 +13,7 @@
 <br>
 <br>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-pixelanay.dev-0d1117?style=for-the-badge&logo=vercel&logoColor=white)](https://pixelanay.dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-pixelanay.me-0d1117?style=for-the-badge&logo=vercel&logoColor=white)](https://pixelanay.me)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-anaygawate-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/anaygawate)
 
 <br>
